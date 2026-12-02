@@ -28,7 +28,7 @@ func healthHandler(w http.ResponseWriter, r *http.Request) {
 	}
 
 	resp := HealthResponse{
-		Status:    "ok",
+		Status:    "ok ji",
 		Timestamp: time.Now().UTC().Format(time.RFC3339),
 	}
 	_ = json.NewEncoder(w).Encode(resp)
